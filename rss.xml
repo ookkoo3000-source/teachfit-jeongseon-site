@@ -6,9 +6,16 @@
   <description>정선 학교별 내신·과목별 화상과외 학습 전략</description>
   <language>ko-kr</language>
   <atom:link href="https://jeongseon.slovrest.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 27 Nov 2026 09:20:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0900</lastBuildDate>
 
   <!-- RSS_ITEMS_START -->
+  <item>
+    <title>사북초등학교 학부모님이 묻는, 분수와 소수를 섞어서 비교하면 헷갈리는 아이</title>
+    <link>https://jeongseon.slovrest.com/blog/jeongseon-sabuk-es-bunsu-sosu-bigyo-hekkallinda.html</link>
+    <guid>https://jeongseon.slovrest.com/blog/jeongseon-sabuk-es-bunsu-sosu-bigyo-hekkallinda.html</guid>
+    <description>분수끼리, 소수끼리는 비교하는데 둘을 섞어서 비교하면 막막해하는 건 분수와 소수가 같은 수를 다르게 나타낸 것이라는 걸 아직 연결 짓지 못해서인 경우가 많아요. 사북초등학교 학생이 분수와 소수를 같은 기준으로 바꿔 비교하는 법을 정리했어요.</description>
+    <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
+  </item>
   <item>
     <title>문곡중학교 학부모님이 묻는 국어 지문 속 한자어가 낯설어 내용을 놓치는 아이</title>
     <link>https://jeongseon.slovrest.com/blog/jeongseon-mungok-ms-gugeo-hanjaeo-makhim.html</link>
