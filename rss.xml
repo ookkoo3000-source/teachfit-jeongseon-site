@@ -6,9 +6,16 @@
   <description>정선 학교별 내신·과목별 화상과외 학습 전략</description>
   <language>ko-kr</language>
   <atom:link href="https://jeongseon.slovrest.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0900</lastBuildDate>
 
   <!-- RSS_ITEMS_START -->
+  <item>
+    <title>고한고등학교 학부모님이 묻는 영어 끊어 읽기, 꼭 해야 할까요</title>
+    <link>https://jeongseon.slovrest.com/blog/jeongseon-gohan-hs-yeongeo-kkeuneo-ilkgi.html</link>
+    <guid>https://jeongseon.slovrest.com/blog/jeongseon-gohan-hs-yeongeo-kkeuneo-ilkgi.html</guid>
+    <description>영어 문장에 빗금을 치며 끊어 읽는 공부가 필요한지 궁금한 부모님이 많아요. 고한고등학교 학생처럼 긴 영어 문장에서 막히는 아이가 끊어 읽기를 언제, 어떻게 쓰면 좋은지 정리했어요.</description>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+  </item>
   <item>
     <title>사북초등학교 학부모님이 묻는, 분수와 소수를 섞어서 비교하면 헷갈리는 아이</title>
     <link>https://jeongseon.slovrest.com/blog/jeongseon-sabuk-es-bunsu-sosu-bigyo-hekkallinda.html</link>
